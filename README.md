@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Josué García
 
-<!--
-**josuegarcia1/josuegarcia1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer | Electronic Engineer**
 
-Here are some ideas to get you started:
+Electronic Engineer focused on software development, combining experience in technical project management with practical knowledge of web, mobile and backend technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in Santiago, Chile. Open to junior software development opportunities.
+
+## Technology Stack
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | HTML5, CSS3, JavaScript, TypeScript, React, Next.js |
+| Backend | Python, FastAPI, Node.js, Express, REST APIs |
+| Mobile | Flutter, Dart, GetX |
+| Databases & ORM | SQL, PostgreSQL, Prisma, SQLAlchemy |
+| Tools & Cloud | Git, GitHub, Docker, Vercel, Supabase, Firebase |
+| Engineering & Embedded Systems | Java, C/C++, ESP32, Arduino |
+
+## Development Principles
+
+- Simple, modular, feature-based architecture.
+- Clean and maintainable code.
+- REST API integration.
+- Testing and debugging.
+- Technical documentation and version control.
+
+## Featured Projects
+
+I am building a portfolio of small, practical applications to demonstrate software development fundamentals. Completed projects will be listed here with source code and live demos when available.
+
+## Professional Interests
+
+Web Development · Mobile Development · Backend Development · Automation
+
+## Connect with me
+
+- [LinkedIn](https://linkedin.com/in/josue-garcia-dev)
+- Portfolio — Coming soon
