@@ -29,6 +29,10 @@ Based in Santiago, Chile. Open to junior software development opportunities.
 
 I am building a portfolio of small, practical applications to demonstrate software development fundamentals. Completed projects will be listed here with source code and live demos when available.
 
+| Project | Stack | Status | Links |
+| --- | --- | --- | --- |
+| P00 — Developer Portfolio | Next.js, React, TypeScript, Tailwind CSS | V1.1 deployed; final review pending | [Live site](https://developer-portfolio-kappa-eosin.vercel.app) · [Source code](https://github.com/josuegarcia1/developer-portfolio) |
+
 ## Professional Interests
 
 Web Development · Mobile Development · Backend Development · Automation
@@ -36,4 +40,4 @@ Web Development · Mobile Development · Backend Development · Automation
 ## Connect with me
 
 - [LinkedIn](https://linkedin.com/in/josue-garcia-dev)
-- Portfolio — Coming soon
+- [Professional portfolio](https://developer-portfolio-kappa-eosin.vercel.app)
