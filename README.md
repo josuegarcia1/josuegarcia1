@@ -31,7 +31,7 @@ I am building a portfolio of small, practical applications to demonstrate practi
 
 | Project | Stack | Status | Links |
 | --- | --- | --- | --- |
-| P00 — Developer Portfolio | Next.js, React, TypeScript, Tailwind CSS | V1.2 deployed; public CV available | [Live site](https://developer-portfolio-kappa-eosin.vercel.app) · [Source code](https://github.com/josuegarcia1/developer-portfolio) |
+| P00 — Developer Portfolio | Next.js, React, TypeScript, Tailwind CSS | V1.2 deployed and accepted; public CV available | [Live site](https://developer-portfolio-kappa-eosin.vercel.app) · [Source code](https://github.com/josuegarcia1/developer-portfolio) |
 
 ## Professional Interests
 
