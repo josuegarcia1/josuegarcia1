@@ -2,9 +2,9 @@
 
 **Software Developer | Electronic Engineer**
 
-Electronic Engineer focused on software development, combining experience in technical project management with practical knowledge of web, mobile and backend technologies.
+Electronic Engineer focused on web, mobile and backend software development. I combine technical project management and team coordination with AI-assisted software projects, including requirements definition, architecture decisions, technical review, testing and deployment.
 
-Based in Santiago, Chile. Open to junior software development opportunities.
+Based in Santiago, Chile. Open to software development opportunities.
 
 ## Technology Stack
 
@@ -27,11 +27,11 @@ Based in Santiago, Chile. Open to junior software development opportunities.
 
 ## Featured Projects
 
-I am building a portfolio of small, practical applications to demonstrate software development fundamentals. Completed projects will be listed here with source code and live demos when available.
+I am building a portfolio of small, practical applications to demonstrate practical software development capabilities. Completed projects will be listed here with source code and live demos when available.
 
 | Project | Stack | Status | Links |
 | --- | --- | --- | --- |
-| P00 — Developer Portfolio | Next.js, React, TypeScript, Tailwind CSS | V1.1 deployed; final review pending | [Live site](https://developer-portfolio-kappa-eosin.vercel.app) · [Source code](https://github.com/josuegarcia1/developer-portfolio) |
+| P00 — Developer Portfolio | Next.js, React, TypeScript, Tailwind CSS | V1.2 deployed; public CV available | [Live site](https://developer-portfolio-kappa-eosin.vercel.app) · [Source code](https://github.com/josuegarcia1/developer-portfolio) |
 
 ## Professional Interests
 
@@ -41,3 +41,4 @@ Web Development · Mobile Development · Backend Development · Automation
 
 - [LinkedIn](https://linkedin.com/in/josue-garcia-dev)
 - [Professional portfolio](https://developer-portfolio-kappa-eosin.vercel.app)
+- [Public CV (PDF)](https://developer-portfolio-kappa-eosin.vercel.app/cv/CV_Josue_Garcia_Publico_V1.2_revision.pdf)
