@@ -33,6 +33,8 @@ I am building a portfolio of small, practical applications to demonstrate practi
 | --- | --- | --- | --- |
 | P00 — Developer Portfolio | Next.js, React, TypeScript, Tailwind CSS | V1.2 deployed and accepted; public CV available | [Live site](https://developer-portfolio-kappa-eosin.vercel.app) · [Source code](https://github.com/josuegarcia1/developer-portfolio) |
 
+| P01 — Expense Tracker | JavaScript, Vite, Chart.js, LocalStorage | V1.0 accepted and deployed | [Live app](https://expense-tracker-five-cyan-82.vercel.app) · [Source code](https://github.com/josuegarcia1/expense-tracker) |
+
 ## Professional Interests
 
 Web Development · Mobile Development · Backend Development · Automation
